@@ -3,20 +3,19 @@
 ## Authors
 
 - **Miaoyuan Wen**. Author, maintainer.
-  [](https://orcid.org/0000-0002-1825-0097)
 
 ## Citation
 
 Source:
 [`DESCRIPTION`](https://github.com/Miaoyuan12138/finalproject/blob/HEAD/DESCRIPTION)
 
-Wen M (2026). *finalproject: project code and narrative*. R package
-version 0.0.3, <https://github.com/Miaoyuan12138/finalproject>.
+Wen M (2026). *finalproject: Data Gaps in Rare Genetic Diseases*. R
+package version 0.1.0, <https://miaoyuan12138.github.io/finalproject/>.
 
     @Manual{,
-      title = {finalproject: project code and narrative},
+      title = {finalproject: Data Gaps in Rare Genetic Diseases},
       author = {Miaoyuan Wen},
       year = {2026},
-      note = {R package version 0.0.3},
-      url = {https://github.com/Miaoyuan12138/finalproject},
+      note = {R package version 0.1.0},
+      url = {https://miaoyuan12138.github.io/finalproject/},
     }

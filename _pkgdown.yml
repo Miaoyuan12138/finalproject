@@ -1,4 +1,19 @@
 url: https://miaoyuan12138.github.io/finalproject/
 template:
   bootstrap: 5
-
+home:
+  title: "Data Gaps in Rare Genetic Diseases"
+navbar:
+  structure:
+    left: [home, articles]
+    right: [github]
+  components:
+    articles:
+      text: Analyses
+      menu:
+      - text: Project proposal
+        href: articles/proposal.html
+      - text: Rare-disease landscape
+        href: articles/orphanet-landscape.html
+      - text: ClinVar evidence gaps
+        href: articles/clinvar-gaps.html

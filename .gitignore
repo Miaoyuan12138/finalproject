@@ -1,0 +1,9 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.DS_Store
+data-raw/cache/*
+!data-raw/cache/.gitkeep
+
+/vignettes/data-raw/cache/

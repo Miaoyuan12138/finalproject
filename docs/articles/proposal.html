@@ -22,7 +22,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">finalproject</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.0.3</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.1.0</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -31,20 +31,16 @@
 
     <div id="navbar" class="collapse navbar-collapse ms-3">
       <ul class="navbar-nav me-auto">
-<li class="nav-item"><a class="nav-link" href="../reference/index.html">Reference</a></li>
 <li class="active nav-item dropdown">
-  <button class="nav-link dropdown-toggle" type="button" id="dropdown-articles" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">Articles</button>
-  <ul class="dropdown-menu" aria-labelledby="dropdown-articles">
-<li><a class="dropdown-item" href="../articles/instructions.html">Instructions for BST260 projects, 2026</a></li>
-    <li><a class="dropdown-item" href="../articles/proposal.html">BST260 Final Project Proposal: Data Gaps in Rare Genetic Diseases</a></li>
-    <li><a class="dropdown-item" href="../articles/stubs.html">Stubs for BST260 projects, 2026</a></li>
+  <button class="nav-link dropdown-toggle" type="button" id="dropdown-analyses" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">Analyses</button>
+  <ul class="dropdown-menu" aria-labelledby="dropdown-analyses">
+<li><a class="dropdown-item" href="../articles/proposal.html">Project proposal</a></li>
+    <li><a class="dropdown-item" href="../articles/orphanet-landscape.html">Rare-disease landscape</a></li>
+    <li><a class="dropdown-item" href="../articles/clinvar-gaps.html">ClinVar evidence gaps</a></li>
   </ul>
 </li>
       </ul>
 <ul class="navbar-nav">
-<li class="nav-item"><form class="form-inline" role="search">
- <input class="form-control" type="search" name="search-input" id="search-input" autocomplete="off" aria-label="Search site" placeholder="Search for" data-search-index="../search.json">
-</form></li>
 <li class="nav-item"><a class="external-link nav-link" href="https://github.com/Miaoyuan12138/finalproject/" aria-label="GitHub"><span class="fa fab fa-github fa-lg"></span></a></li>
       </ul>
 </div>
@@ -75,6 +71,7 @@
 </h3>
 <p>For my final project, I would like to study rare genetic diseases and the uneven amount of information available across different diseases. I am particularly interested in genetics and rare diseases, and I would like to use this project to understand not only disease characteristics, but also possible gaps in the biomedical knowledge available for different rare conditions.</p>
 <p>I plan to use two public biomedical data resources: <strong>Orphanet/Orphadata</strong> and <strong>ClinVar</strong>. Since these datasets were not the main datasets used in class, I am requesting approval to introduce them for this project.</p>
+<p>Orphanet provides a rare-disease nomenclature and interoperable structured knowledge resources <span class="citation" data-cites="rath2012orphanet">(<a href="#ref-rath2012orphanet" role="doc-biblioref">Rath et al. 2012</a>)</span>, while ClinVar is a public archive of submitted interpretations linking human sequence variation to phenotypes <span class="citation" data-cites="landrum2014clinvar">(<a href="#ref-landrum2014clinvar" role="doc-biblioref">Landrum et al. 2014</a>)</span>. These resources motivate treating database coverage itself as an object of study.</p>
 <p>The overall theme of my project is:</p>
 <blockquote>
 <p><strong>Which rare genetic diseases are better characterized, and what disease characteristics are associated with having more documented genetic evidence?</strong></p>
@@ -223,6 +220,14 @@
 </h2>
 <p>The final project will use rare diseases as a setting to examine an issue that I find especially interesting in health data science: <strong>the data we observe are partly determined by what medicine has chosen or been able to measure and study</strong>.</p>
 <p>Rather than treating missing data and unequal amounts of genetic evidence only as technical problems, I want to investigate what these patterns may tell us about gaps in rare-disease knowledge.</p>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-landrum2014clinvar" class="csl-entry" role="listitem">
+Landrum, Melissa J, Jennifer M Lee, George R Riley, et al. 2014. <span>“ClinVar: Public Archive of Relationships Among Sequence Variation and Human Phenotype.”</span> <em>Nucleic Acids Research</em> 42 (D1): D980–85. <a href="https://doi.org/10.1093/nar/gkt1113" class="external-link">https://doi.org/10.1093/nar/gkt1113</a>.
+</div>
+<div id="ref-rath2012orphanet" class="csl-entry" role="listitem">
+Rath, Ana, Annie Olry, Ferdinand Dhombres, Mary M Brandt, Bruno Urbero, and Segolene Ayme. 2012. <span>“Representation of Rare Diseases in Health Information Systems: The Orphanet Approach to Serve a Wide Range of End Users.”</span> <em>Human Mutation</em> 33 (5): 803–8. <a href="https://doi.org/10.1002/humu.22078" class="external-link">https://doi.org/10.1002/humu.22078</a>.
+</div>
+</div>
 </section><script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);

@@ -16,6 +16,13 @@ I plan to use two public biomedical data resources:
 the main datasets used in class, I am requesting approval to introduce
 them for this project.
 
+Orphanet provides a rare-disease nomenclature and interoperable
+structured knowledge resources ([Rath et al.
+2012](#ref-rath2012orphanet)), while ClinVar is a public archive of
+submitted interpretations linking human sequence variation to phenotypes
+([Landrum et al. 2014](#ref-landrum2014clinvar)). These resources
+motivate treating database coverage itself as an object of study.
+
 The overall theme of my project is:
 
 > **Which rare genetic diseases are better characterized, and what
@@ -273,3 +280,14 @@ been able to measure and study**.
 Rather than treating missing data and unequal amounts of genetic
 evidence only as technical problems, I want to investigate what these
 patterns may tell us about gaps in rare-disease knowledge.
+
+Landrum, Melissa J, Jennifer M Lee, George R Riley, et al. 2014.
+“ClinVar: Public Archive of Relationships Among Sequence Variation and
+Human Phenotype.” *Nucleic Acids Research* 42 (D1): D980–85.
+<https://doi.org/10.1093/nar/gkt1113>.
+
+Rath, Ana, Annie Olry, Ferdinand Dhombres, Mary M Brandt, Bruno Urbero,
+and Segolene Ayme. 2012. “Representation of Rare Diseases in Health
+Information Systems: The Orphanet Approach to Serve a Wide Range of End
+Users.” *Human Mutation* 33 (5): 803–8.
+<https://doi.org/10.1002/humu.22078>.

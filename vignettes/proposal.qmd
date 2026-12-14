@@ -2,6 +2,11 @@
 title: "BST260 Final Project Proposal: Data Gaps in Rare Genetic Diseases"
 author: "Miaoyuan Wen"
 date: 2026-11-20
+bibliography: ../refs.bib
+format:
+  html:
+    toc: true
+    code-fold: true
 ---
 
 # To: BST260 Teaching Team, Fall 2026
@@ -11,6 +16,8 @@ date: 2026-11-20
 For my final project, I would like to study rare genetic diseases and the uneven amount of information available across different diseases. I am particularly interested in genetics and rare diseases, and I would like to use this project to understand not only disease characteristics, but also possible gaps in the biomedical knowledge available for different rare conditions.
 
 I plan to use two public biomedical data resources: **Orphanet/Orphadata** and **ClinVar**. Since these datasets were not the main datasets used in class, I am requesting approval to introduce them for this project.
+
+Orphanet provides a rare-disease nomenclature and interoperable structured knowledge resources [@rath2012orphanet], while ClinVar is a public archive of submitted interpretations linking human sequence variation to phenotypes [@landrum2014clinvar]. These resources motivate treating database coverage itself as an object of study.
 
 The overall theme of my project is:
 

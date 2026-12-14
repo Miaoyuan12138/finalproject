@@ -1,20 +1,20 @@
 Package: finalproject
-Title: project code and narrative
-Version: 0.0.3
+Title: Data Gaps in Rare Genetic Diseases
+Version: 0.1.0
 Authors@R:
-    person(given = "Miaoyuan",
-           family = "Wen",
-           role = c("aut", "cre"),
-           email = "mwen@hsph.harvard.edu",
-           comment = c(ORCID = "0000-0002-1825-0097"))
-Description: provide text on what your project emphasizes and 
-	accomplishes in three or more complete sentences.
+    person(given = "Miaoyuan", family = "Wen", role = c("aut", "cre"),
+           email = "mwen@hsph.harvard.edu")
+Description: Integrates Orphanet/Orphadata and NCBI ClinVar to study uneven
+    biomedical characterization of rare genetic diseases. The project describes
+    prevalence, natural history, inheritance, gene associations, and missingness,
+    then evaluates how disease prevalence and other characteristics relate to the
+    amount of pathogenic or likely pathogenic evidence documented in ClinVar.
 Depends: R (>= 4.5.0)
-Suggests: knitr, testthat, rmarkdown, pkgdown
+Imports: xml2, dplyr, tidyr, stringr, purrr, ggplot2, readr, data.table, broom, scales, tibble
+Suggests: knitr, rmarkdown, pkgdown, quarto
 License: Artistic-2.0
 VignetteBuilder: quarto
 Encoding: UTF-8
-URL: https://github.com/Miaoyuan12138/finalproject
+URL: https://miaoyuan12138.github.io/finalproject/, https://github.com/Miaoyuan12138/finalproject
 BugReports: https://github.com/Miaoyuan12138/finalproject/issues
-Config/roxygen2/version: 8.1.1
 Roxygen: list(markdown=TRUE)
